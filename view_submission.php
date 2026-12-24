@@ -56,7 +56,8 @@ $isteacher = has_capability('mod/dialoguebuilder:grade', $context);
 if ($isteacher) {
     $canview = true;
 } else if (isset($dialoguebuilder->gallerymode) && $dialoguebuilder->gallerymode > 0) {
-    if ($submission->status === 'submitted') { // Can only view submitted works in gallery.
+    if ($submission->status === 'submitted') {
+        // Can only view submitted works in gallery.
         $now = time();
         $mysubmission = $DB->get_record('dialoguebuilder_subs', [
             'dialoguebuilderid' => $dialoguebuilder->id,
@@ -64,13 +65,16 @@ if ($isteacher) {
         ]);
         $hassubmitted = ($mysubmission && $mysubmission->status === 'submitted');
 
-        if ($dialoguebuilder->gallerymode == 1) { // Free.
+        if ($dialoguebuilder->gallerymode == 1) {
+            // Free.
             $canview = true;
-        } else if ($dialoguebuilder->gallerymode == 2) { // Post before view.
+        } else if ($dialoguebuilder->gallerymode == 2) {
+            // Post before view.
             if ($hassubmitted) {
                 $canview = true;
             }
-        } else if ($dialoguebuilder->gallerymode == 3) { // After deadline.
+        } else if ($dialoguebuilder->gallerymode == 3) {
+            // After deadline.
             if ($dialoguebuilder->timeclose > 0 && $now > $dialoguebuilder->timeclose) {
                 $canview = true;
             }

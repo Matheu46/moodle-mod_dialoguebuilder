@@ -53,13 +53,16 @@ if (isset($dialoguebuilder->gallerymode) && $dialoguebuilder->gallerymode > 0) {
         ]);
         $hassubmitted = ($submission && $submission->status === 'submitted');
 
-        if ($dialoguebuilder->gallerymode == 1) { // Free.
+        if ($dialoguebuilder->gallerymode == 1) {
+            // Free.
             $canview = true;
-        } else if ($dialoguebuilder->gallerymode == 2) { // Post before view.
+        } else if ($dialoguebuilder->gallerymode == 2) {
+            // Post before view.
             if ($hassubmitted) {
                 $canview = true;
             }
-        } else if ($dialoguebuilder->gallerymode == 3) { // After deadline.
+        } else if ($dialoguebuilder->gallerymode == 3) {
+            // After deadline.
             if ($dialoguebuilder->timeclose > 0 && $now > $dialoguebuilder->timeclose) {
                 $canview = true;
             }
