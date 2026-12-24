@@ -1,0 +1,30 @@
+{
+    "name": "matheu46/moodle-mod_dialoguebuilder",
+    "description": "Moodle activity module where students create, play back, and export interactive conversational scripts.",
+    "type": "moodle-mod",
+    "license": "GPL-3.0-or-later",
+    "homepage": "https://github.com/Matheu46/moodle-mod_dialoguebuilder",
+    "keywords": [
+        "moodle",
+        "moodle-mod",
+        "activity",
+        "dialogue",
+        "dialoguebuilder"
+    ],
+    "authors": [
+        {
+            "name": "Matheus Mathias",
+            "homepage": "https://github.com/Matheu46"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/Matheu46/moodle-mod_dialoguebuilder/issues",
+        "source": "https://github.com/Matheu46/moodle-mod_dialoguebuilder"
+    },
+    "require": {
+        "composer/installers": "^1.0 || ^2.0"
+    },
+    "extra": {
+        "installer-name": "dialoguebuilder"
+    }
+}
