@@ -1,5 +1,10 @@
 # Moodle plugin: mod_dialoguebuilder
 
+## 0.1.3 (2026-12-24)
+
+### Packaging & Distribution
+- Added `composer.json` with `moodle-mod` type and `composer/installers` support for Packagist/Composer installation.
+
 ## 0.1.2 (2026-09-05)
 
 ### Performance & Database
