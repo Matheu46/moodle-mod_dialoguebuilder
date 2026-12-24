@@ -28,4 +28,4 @@ $plugin->version   = 2026122400;
 $plugin->requires  = 2024100100;        // Requires this Moodle version (Moodle 4.5 approx release date).
 $plugin->component = 'mod_dialoguebuilder';
 $plugin->maturity  = MATURITY_ALPHA;
-$plugin->release   = '0.1.3';
+$plugin->release   = 'v0.1.3';
